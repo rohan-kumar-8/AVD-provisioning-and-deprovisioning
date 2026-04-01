@@ -1,0 +1,1025 @@
+[
+    {
+        "Name":  "Az.Accounts",
+        "Version":  {
+                        "Major":  5,
+                        "Minor":  1,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Advisor",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Aks",
+        "Version":  {
+                        "Major":  7,
+                        "Minor":  0,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.AnalysisServices",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  2,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.ApiManagement",
+        "Version":  {
+                        "Major":  4,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.App",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  0,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.AppConfiguration",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  0,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.ApplicationInsights",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  3,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.ArcResourceBridge",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Attestation",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Automanage",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Automation",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  11,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Batch",
+        "Version":  {
+                        "Major":  3,
+                        "Minor":  7,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Billing",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  2,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Cdn",
+        "Version":  {
+                        "Major":  5,
+                        "Minor":  0,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.CloudService",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.CognitiveServices",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  16,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Compute",
+        "Version":  {
+                        "Major":  10,
+                        "Minor":  0,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.ConfidentialLedger",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.ConnectedMachine",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  1,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.ContainerInstance",
+        "Version":  {
+                        "Major":  4,
+                        "Minor":  1,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.ContainerRegistry",
+        "Version":  {
+                        "Major":  4,
+                        "Minor":  3,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.CosmosDB",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  18,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.DataBoxEdge",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  2,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Databricks",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  10,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.DataFactory",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  19,
+                        "Build":  4,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.DataLakeAnalytics",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.DataLakeStore",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  4,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.DataProtection",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  7,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.DataShare",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  1,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.DesktopVirtualization",
+        "Version":  {
+                        "Major":  5,
+                        "Minor":  4,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.DevCenter",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  0,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.DevTestLabs",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Dns",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  3,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.DnsResolver",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  1,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.ElasticSan",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  4,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.EventGrid",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  2,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.EventHub",
+        "Version":  {
+                        "Major":  5,
+                        "Minor":  3,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.FrontDoor",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  13,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Functions",
+        "Version":  {
+                        "Major":  4,
+                        "Minor":  2,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.HDInsight",
+        "Version":  {
+                        "Major":  6,
+                        "Minor":  3,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.HealthcareApis",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.HealthDataAIServices",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  0,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.IotHub",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  8,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.KeyVault",
+        "Version":  {
+                        "Major":  6,
+                        "Minor":  3,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Kusto",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  4,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.LoadTesting",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.LogicApp",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  6,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.MachineLearning",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  2,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.MachineLearningServices",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  2,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Maintenance",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  5,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.ManagedServiceIdentity",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  0,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.ManagedServices",
+        "Version":  {
+                        "Major":  3,
+                        "Minor":  1,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.MarketplaceOrdering",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  2,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Migrate",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  8,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Monitor",
+        "Version":  {
+                        "Major":  6,
+                        "Minor":  0,
+                        "Build":  2,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.MySql",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  4,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Network",
+        "Version":  {
+                        "Major":  7,
+                        "Minor":  18,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.NetworkCloud",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Nginx",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  2,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.NotificationHubs",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  2,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.OperationalInsights",
+        "Version":  {
+                        "Major":  3,
+                        "Minor":  3,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Oracle",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  1,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.PolicyInsights",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  7,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.PostgreSql",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  3,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.PowerBIEmbedded",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.PrivateDns",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  2,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.RecoveryServices",
+        "Version":  {
+                        "Major":  7,
+                        "Minor":  7,
+                        "Build":  2,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.RedisCache",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  11,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.RedisEnterpriseCache",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  5,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Relay",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  1,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.ResourceGraph",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  2,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.ResourceMover",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  3,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Resources",
+        "Version":  {
+                        "Major":  8,
+                        "Minor":  0,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Security",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  8,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.SecurityInsights",
+        "Version":  {
+                        "Major":  3,
+                        "Minor":  2,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.ServiceBus",
+        "Version":  {
+                        "Major":  4,
+                        "Minor":  1,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.ServiceFabric",
+        "Version":  {
+                        "Major":  3,
+                        "Minor":  5,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.SignalR",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Sql",
+        "Version":  {
+                        "Major":  6,
+                        "Minor":  0,
+                        "Build":  4,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.SqlVirtualMachine",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  4,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.StackHCI",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  6,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.StackHCIVM",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Storage",
+        "Version":  {
+                        "Major":  9,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.StorageAction",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  0,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.StorageMover",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  5,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.StorageSync",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  5,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.StreamAnalytics",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Support",
+        "Version":  {
+                        "Major":  2,
+                        "Minor":  1,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Synapse",
+        "Version":  {
+                        "Major":  3,
+                        "Minor":  2,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.TrafficManager",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  3,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Websites",
+        "Version":  {
+                        "Major":  3,
+                        "Minor":  4,
+                        "Build":  1,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    },
+    {
+        "Name":  "Az.Workloads",
+        "Version":  {
+                        "Major":  1,
+                        "Minor":  0,
+                        "Build":  0,
+                        "Revision":  -1,
+                        "MajorRevision":  -1,
+                        "MinorRevision":  -1
+                    }
+    }
+]

@@ -1,0 +1,33 @@
+{
+    "Azure": {
+        "SubscriptionId": "83a9d7e9-08fa-448e-a364-c4941ed249ae",
+        "TenantId": "4041d3e6-8c17-40ab-887b-99c487a43360"
+    },
+    "ResourceGroup": {
+        "Name": "TLSVDI",
+        "Location": "westus2"
+    },
+    "HostPool": {
+        "Name": "mozaiq-tlsvdi-hp-wus-01",
+        "ResourceGroup": "TLSVDI"
+    },
+    "VM": {
+        "Size": "Standard_B2ls_v2",
+        "VNetName": "TLSVDI-USWest2",
+        "VNetResourceGroup": "TLSVDI",
+        "SubnetName": "TLSVDI-WestUS2",
+        "GalleryName": "mozaiq_tlsvdi_image",
+        "ImageDefinition": "window11",
+        "ImageVersion": "latest",
+        "OSDiskType": "Standard_LRS",
+        "AdminUsername": "avdadmin"
+    },
+    "Provisioning": {
+        "PostDeployWaitMinutes": 30,
+        "TargetTimeZone": "Pacific Standard Time"
+    },
+    "Logging": {
+        "LogDirectory": "./Logs",
+        "EnableTranscript": true
+    }
+}

@@ -1,0 +1,17 @@
+# ============================================================
+# AVD Provisioning Scripts — .gitignore
+# ============================================================
+
+# Exclude all generated log files
+Logs/
+*.log
+
+# Exclude PowerShell transcript files
+*.pslog
+
+# Exclude Windows temp / test artifacts
+*.tmp
+*.bak
+
+# Exclude VS Code settings (optional — remove if you want to share these)
+.vscode/
